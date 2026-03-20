@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ความสำคัญของสิ่งแวดล้อม</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            margin: 0;
+            background: #f4f7f2;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background: #2e7d32;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a5d6a7;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            background: linear-gradient(45deg, #2e7d32, #66bb6a);
+        }
+
+        .hero {
+            height: 60vh;
+            background: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: 0.4s;
+            opacity: 0;
+            transform: translateY(40px);
+        }
+
+        .card.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        footer {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="page2.html">ความสำคัญ</a>
+    <a href="page3.html">วิธีการ</a>
+    <a href="page4.html">ประโยชน์</a>
+</nav>
+
+<header>
+    <h1>🌿 ความสำคัญของสิ่งแวดล้อม</h1>
+    <p>เรียนรู้เพื่อดูแลโลกของเรา</p>
+</header>
+
+<section class="hero">
+    <h2>Environment Matters</h2>
+</section>
+
+<div class="container">
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e">
+            <div class="card-content">
+                <h3>🌳 สิ่งแวดล้อมคืออะไร</h3>
+                <p>คือสิ่งรอบตัวเรา เช่น อากาศ น้ำ ดิน และสิ่งมีชีวิต</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429">
+            <div class="card-content">
+                <h3>⚠️ ปัญหาที่เกิดขึ้น</h3>
+                <p>มลพิษ ขยะ และการตัดไม้ ทำให้ธรรมชาติเสื่อมโทรม</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e">
+            <div class="card-content">
+                <h3>💚 ทำไมต้องรักษา</h3>
+                <p>เพื่อให้มนุษย์และสัตว์อยู่ร่วมกันได้อย่างยั่งยืน</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Environmental Care</p>
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll', () => {
+    cards.forEach(card => {
+        if(card.getBoundingClientRect().top < window.innerHeight - 50){
+            card.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>

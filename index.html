@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>รักษ์โลก 🌍 - การรักษาสิ่งแวดล้อม</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            margin: 0;
+            background: #f4f7f2;
+        }
+
+        /* Navbar */
+        nav {
+            position: sticky;
+            top: 0;
+            background: #2e7d32;
+            padding: 15px;
+            text-align: center;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a5d6a7;
+            transform: scale(1.1);
+        }
+
+        /* Header / Site Title */
+        header {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            background: linear-gradient(45deg, #2e7d32, #66bb6a);
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 70vh;
+            background: url('https://images.unsplash.com/photo-1509223197845-458d87318791?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMTc3M3wwfDF8c2VhcmNofDF8fHRyZWV8ZW58MHx8fHwxNjg5NjMwMjky&ixlib=rb-4.0.3&q=80&w=1080') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+            animation: fadeIn 2s ease;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: 0.4s;
+            opacity: 0;
+            transform: translateY(40px);
+            text-align: center;
+        }
+
+        .card.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card-content h3 {
+            margin-bottom: 10px;
+            color: #2e7d32;
+        }
+
+        footer {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="page2.html">ความสำคัญ</a>
+    <a href="page3.html">วิธีการ</a>
+    <a href="page4.html">ประโยชน์</a>
+</nav>
+
+<header>
+    <h1>🌿 รักษ์โลก - Environmental Care</h1>
+    <p>เว็บไซต์ให้ความรู้และแนวทางการดูแลสิ่งแวดล้อมเพื่อโลกที่ดีกว่า</p>
+</header>
+
+<section class="hero">
+    <h2>เริ่มต้นวันนี้ เพื่อโลกของพรุ่งนี้</h2>
+    <p>ทุกการกระทำเล็ก ๆ ของคุณสามารถสร้างความแตกต่างได้</p>
+</section>
+
+<div class="container">
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080">
+            <div class="card-content">
+                <h3>🌳 ธรรมชาติสำคัญ</h3>
+                <p>ต้นไม้และป่าไม้คือแหล่งชีวิตของทุกสิ่งมีชีวิต</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080">
+            <div class="card-content">
+                <h3>⚠️ ปัญหาสิ่งแวดล้อม</h3>
+                <p>มลพิษและตัดไม้ทำลายป่าก่อให้เกิดปัญหารุนแรง</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080">
+            <div class="card-content">
+                <h3>♻️ การอนุรักษ์</h3>
+                <p>ปลูกต้นไม้ ลดใช้ทรัพยากร และรีไซเคิล</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501877008226-4f0f1475f47f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080">
+            <div class="card-content">
+                <h3>💚 โลกที่ยั่งยืน</h3>
+                <p>ช่วยกันดูแลป่าไม้ เพื่ออนาคตที่ดีกว่า</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 รักษ์โลก 🌍</p>
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll', () => {
+    cards.forEach(card => {
+        if(card.getBoundingClientRect().top < window.innerHeight - 50){
+            card.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
